@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注意：属性名称没有android:前缀，直接使用vendor-id和product-id -->
+    <usb-device
+            vendor-id="11205"
+            product-id="1551"
+    />
+    <usb-device
+            vendor-id="11205"
+            product-id="1648"
+    />
+</resources>

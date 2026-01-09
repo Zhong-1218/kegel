@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+             android:id="@+id/rootLayout"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent">
+
+    <!-- Camera -->
+    <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    <!-- Skeleton overlay -->
+    <com.kotlin.kegelai.kegelai.SkeletonOverlayView
+            android:id="@+id/skeletonOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent" />
+
+    <!-- ===== 顶部 HUD（同一排） ===== -->
+    <LinearLayout
+            android:id="@+id/topHud"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:layout_gravity="top">
+
+        <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"/>
+
+        <!-- 右：可拖动虚拟教练 -->
+        <com.kotlin.kegelai.ui.DraggableFrameLayout
+                android:id="@+id/coachDragContainer"
+                android:layout_width="640dp"
+                android:layout_height="640dp">
+
+            <!-- 虚拟数字人画中画（右上角） -->
+            <com.kotlin.kegelai.ui.CoachGlbView
+                    android:id="@+id/coachGlbView"
+                    android:layout_width="240dp"
+                    android:layout_height="240dp"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="12dp"
+                    android:visibility="visible"/>
+
+        </com.kotlin.kegelai.ui.DraggableFrameLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Compose 主题配置 -->
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 状态栏颜色 -->
+        <item name="android:statusBarColor">@color/gradient_start</item>
+        <!-- 状态栏文字颜色反转（浅色背景用深色文字） -->
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- 导航栏颜色 -->
+        <item name="android:navigationBarColor">@color/gradient_start</item>
+        <!-- 导航栏文字颜色反转 -->
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- 默认字体和颜色可在 Compose 中覆盖 -->
+    </style>
+
+</resources>

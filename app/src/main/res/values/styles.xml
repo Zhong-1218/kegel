@@ -1,0 +1,13 @@
+<resources>
+    <!-- 旧版基础主题，如果不用 Compose 可以用 -->
+    <style name="Theme.kegelai" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gradient_start</item>
+        <item name="colorPrimaryVariant">@color/gradient_end</item>
+        <item name="colorOnPrimary">@color/black</item>
+    </style>
+    <!-- 无ActionBar版本 -->
+    <style name="Theme.kegelai.NoActionBar" parent="Theme.kegelai">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
